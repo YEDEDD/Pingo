@@ -44,7 +44,6 @@
 - **当前支持**：macOS Apple Silicon（M 系列芯片），Intel Mac 与 Windows 版规划中
 - **意见反馈**：[提交建议或问题](https://pingo.aiflo.cn/#feedback)
 
-> 本仓库仅用于发布 Pingo 安装包与更新说明，不包含应用源码
 
 ---
 
@@ -74,5 +73,3 @@ Instead of asking you to build complex systems or keep up streaks, Pingo removes
 - **Latest Release**: [GitHub Releases](https://github.com/YEDEDD/Pingo/releases/latest)
 - **Platform Support**: macOS Apple Silicon (M-series) available now; Intel Mac and Windows builds are planned
 - **Feedback**: [Share feedback or report an issue](https://pingo.aiflo.cn/#feedback)
-
-> This repository hosts official Pingo installers and release notes only. Source code is not published here.
